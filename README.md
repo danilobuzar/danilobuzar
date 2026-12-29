@@ -1,7 +1,5 @@
 ### Hey there, I'm Danilo Buzar 👋
 
-:computer: Liferay Architect
-
 ### Find me around the web :earth_americas:
 
 [![Linkedin: Danilo Buzar](https://img.shields.io/badge/-danilobuzar-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/danilobuzar/)](https://www.linkedin.com/in/danilobuzar/)
